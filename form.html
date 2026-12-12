@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Form 1</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width , initial-scale=1.0">
+    <style>
+        body{
+            background-color: #313131;
+            color: #fff;
+        }
+        fieldset{
+            background-color: lightblue;
+            color: #313131;
+        }
+        legend{
+            background-color: bisque;
+            color: #313131;
+        }
+    </style>
+</head>
+<body>
+    <form action="" method="get" enctype="" accept-charset="" autocomplete="on">
+        <label for="First">First Name : </label>
+        <input type="text" id="First" placeholder="Enter First Name" name="" required>
+        <br>
+        <label for="Second">Second Name :</label>
+        <input type="text" id="Second" placeholder="Second Name" required>
+        <br>
+        <button type="submit">Submit</button>
+        <fieldset>
+            <legend>Do Ready ?</legend>
+            <input type="radio" name="radio" id="radio">
+            <label for="radio">Yes</label>
+            <label ><input type="radio" name="radio" >No?</label>
+        </fieldset>
+        <br>
+        <label for="file">Upload Your result : </label>
+        <input type="file" name="" id="file">
+        <br>
+        <hr>
+        <br>
+        <label for="date">Choose Your Date and birth : </label>
+        <input type="datetime-local" name="" id="date">
+        <br>
+        <br>
+        <label> <input type="checkbox" name="" id="check">English</label>
+        <label><input type="checkbox" name="" id="check">Hindi</label>
+        <video  width="320" height="280" autoplay muted controls>
+            <source src="./WIN_20261204_23_59_42_Pro.mp4">
+        </video>
+        <br>
+        <br>
+        <fieldset>
+            <legend>Choose You liking</legend>
+            <label for="fav">Select fav :</label>
+            <select name="favourite" id="fav"> 
+                <option value="cri">Cricket</option>
+                <option value="bad">Badmintion</option>
+            </select>
+        </fieldset>
+        
+        
+
+    </form>
+
+</body>
+</html>
